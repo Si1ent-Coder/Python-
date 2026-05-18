@@ -52,24 +52,27 @@ str = "Raghav"
 
 # if-elif-else
 
-age = (int)(input("Enter Your age\n"))
+# age = (int)(input("Enter Your age\n"))
 
-if(age >= 18):
-    print("You are eligible for vote")
-elif(age >= 6 and age < 18):
-    print("You are a teenager")
+# if(age >= 18):
+#     print("You are eligible for vote")
+# elif(age >= 6 and age < 18):
+#     print("You are a teenager")
 
-else:
-    print("You are a child")
+# else:
+#     print("You are a child")
 
 
-light = "green"
+# light = "green"
 
-if(light == "red"):
-    print("Stop")
-elif(light == "green"):
-    print("go")
-else:
-    print("look")
+# if(light == "red"):
+#     print("Stop")
+# elif(light == "green"):
+#     print("go")
+# else:
+#     print("look")
 
-    
+
+
+
+# Indentation is the proper spacing in the python
