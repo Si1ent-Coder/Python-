@@ -119,3 +119,115 @@
 
 
 
+
+# email = input("Enter your email\n")
+# password = input("Enter Password\n")
+
+# if email == "1raghav.chauhan@gmail.com" and password == '1234' :
+#     print("This is DashBoard baby")
+# elif email == "1raghav.chauhan@gmail.com" and password != '1234':
+#     print("password is incorrect")
+# else:
+#     print("Login Failed")
+
+
+
+
+#  menu driven calculator
+
+# fnum = int(input('Enter the 1st number\n'))
+# snum = int(input('Enter the operation\n'))
+
+# op = input('Enter the operation\n')
+
+# if op == '+':
+#     print(fnum+snum)
+# elif op == '-':
+#     print(fnum-snum)
+    
+# elif op == '*':
+#     print(fnum*snum)
+# elif op == '/':
+#     print(fnum//snum)
+
+
+
+# Modules in Python
+
+
+# math
+# import math
+# print(math.factorial(5))
+
+
+
+# keyword
+# import keyword
+
+# print(keyword.kwlist)
+
+
+# random
+
+# import random
+# print(random.randint(1,100))
+
+
+# datetime
+
+# import datetime
+
+# print(datetime.datetime.now())
+
+
+# modules
+
+# help('modules')
+
+
+
+
+#  Loops in python
+# while loop
+# for loop
+
+
+
+
+
+# while loop
+# number = int(input('enter the number\n'))
+
+# i = 1
+# while i < 11:
+#     print(i," X ",number," = ",i*number)
+#     i+=1
+# else:
+#     print("number is not in the range of loop boundary")
+
+
+# number guessing game
+
+import random
+
+jackpot = random.randint(1,100)
+
+guess = int(input("guess a number\n"))
+
+
+count = 1
+
+while guess != jackpot:
+    if guess < jackpot:
+        print("lesser number")
+    else:
+        print("greater number")
+    count += 1
+
+    guess = int(input("guess again\n"))
+
+
+print("You guess in ",count,"times and the number was",jackpot)
+
+
+
