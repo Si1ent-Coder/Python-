@@ -208,26 +208,43 @@
 
 # number guessing game
 
-import random
+# import random
 
-jackpot = random.randint(1,100)
+# jackpot = random.randint(1,100)
 
-guess = int(input("guess a number\n"))
-
-
-count = 1
-
-while guess != jackpot:
-    if guess < jackpot:
-        print("lesser number")
-    else:
-        print("greater number")
-    count += 1
-
-    guess = int(input("guess again\n"))
+# guess = int(input("guess a number\n"))
 
 
-print("You guess in ",count,"times and the number was",jackpot)
+# count = 1
+
+# while guess != jackpot:
+#     if guess < jackpot:
+#         print("lesser number")
+#     else:
+#         print("greater number")
+#     count += 1
+
+#     guess = int(input("guess again\n"))
+
+
+# print("You guess in ",count,"times and the number was",jackpot)
 
 
 
+
+# for loop in python
+
+
+# for i in range(10,0,-1):
+#     print(i,end=" ")
+
+
+
+
+# program to find the population before 10 years
+
+# curr_pop = 10000
+
+# for i in range(10,0,-1):
+#     print(i,curr_pop)
+#     curr_pop = curr_pop//1.1
