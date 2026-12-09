@@ -145,12 +145,58 @@
 
 
 
-L1 = [[1,2],[2,3]]
+# L1 = [[1,2],[2,3]]
 
-L2 = L1.copy()
+# L2 = L1.copy()
 
-L2[0][0] = 54
+# L2[0][0] = 54
 
-print(L1)
-print(L2)
+# print(L1)
+# print(L2)
+
+
+# List Comprehension
+# List Comprehension provides a concise way of creating lists.
+
+
+# add 1 to 10 numbers in a list
+
+# l = []
+# for i in range(1,11):
+#     l.append(i)
+
+# print(l)
+
+
+# L = [i for i in range(1,11)]
+# print(L)
+
+
+# scalar multiplication on a vector
+
+v = [2,3,4]
+s  = -3
+sc  = 3
+
+
+# print(v*s) # this will give a empty list
+# print(v*sc) # this will give the three times of the list
+
+
+# d = [s*i for i in v]
+# print(d)
+
+# L = [1,2,3,4]
+# L = [i*i for i in L]
+
+# print(L)
+
+
+# a = [i for i in range(1,51) if i % 5 == 0]
+
+# print(a)
+
+
+
+# nested if with the list comprehension
 
